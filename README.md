@@ -121,6 +121,8 @@ List of Open Source projects I have contributed to on GitHub
 
 * [random-issue-picker](https://github.com/DenverCoderOne/random-issue-picker) - Select random github issue by certain criteria
 
+* [Razzia](https://github.com/DenverCoderOne/Razzia)
+
 * [readme-repos-list](https://github.com/DenverCoderOne/readme-repos-list) - 🖇️ GitHub Action to list repositories in a README (fork of readme-repos-list by koj-co)
 
 * [refined-github](https://github.com/DenverCoderOne/refined-github) - :octocat: Browser extension that simplifies the GitHub interface and adds useful features
