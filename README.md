@@ -41,8 +41,6 @@ List of Open Source projects I have contributed to on GitHub
 
 * [creative-profile-readme](https://github.com/DenverCoderOne/creative-profile-readme) - Fork of creative-profile-readme - A Collection of GitHub Profiles with awesome readme
 
-* [Crisis-Connections](https://github.com/DenverCoder1/Crisis-Connections) - A repeat caller list UI for the non-profit Crisis Connections.
-
 * [daily](https://github.com/DenverCoderOne/daily) - Fork of daily.dev - Curated dev news delivered to your new tab 👩🏽‍💻
 
 * [dateparser](https://github.com/DenverCoderOne/dateparser) - python parser for human readable dates
